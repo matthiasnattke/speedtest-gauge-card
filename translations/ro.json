@@ -1,0 +1,23 @@
+{
+  "Download": "Descărcare",
+  "Upload": "Încărcare",
+  "Server": "Server",
+  "Title": "Titlu",
+  "Compact view": "Vizualizare compactă",
+  "Booked download speed in Mbit/s": "Viteza de descărcare din contract în Mbit/s",
+  "Booked upload speed in Mbit/s": "Viteza de încărcare din contract în Mbit/s",
+  "Dials end at (Mbit/s)": "Capătul scalelor (Mbit/s)",
+  "Button that starts the measurement": "Butonul care pornește măsurarea",
+  "Choose entities yourself": "Alege entitățile manual",
+  "Speed test": "Test de viteză",
+  "Measure now": "Măsoară acum",
+  "Measuring …": "Se măsoară …",
+  "{0} of the booked speed": "{0} din viteza din contract",
+  "Failed measurements": "Măsurători eșuate",
+  "Last 7 days": "Ultimele 7 zile",
+  "Average": "Medie",
+  "Maximum": "Maximum",
+  "Minimum": "Minimum",
+  "not available": "indisponibil",
+  "Loading …": "Se încarcă …"
+}

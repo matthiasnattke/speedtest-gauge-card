@@ -1,0 +1,23 @@
+{
+  "Download": "ডাউনলোড",
+  "Upload": "আপলোড",
+  "Server": "সার্ভার",
+  "Title": "শিরোনাম",
+  "Compact view": "সংক্ষিপ্ত দৃশ্য",
+  "Booked download speed in Mbit/s": "চুক্তির ডাউনলোড গতি (Mbit/s)",
+  "Booked upload speed in Mbit/s": "চুক্তির আপলোড গতি (Mbit/s)",
+  "Dials end at (Mbit/s)": "মিটারের শেষ মান (Mbit/s)",
+  "Button that starts the measurement": "যে বোতাম পরিমাপ শুরু করে",
+  "Choose entities yourself": "নিজে এনটিটি বাছাই করুন",
+  "Speed test": "গতি পরীক্ষা",
+  "Measure now": "এখনই মাপুন",
+  "Measuring …": "মাপা হচ্ছে …",
+  "{0} of the booked speed": "চুক্তির গতির {0}",
+  "Failed measurements": "ব্যর্থ পরিমাপ",
+  "Last 7 days": "গত 7 দিন",
+  "Average": "গড়",
+  "Maximum": "সর্বোচ্চ",
+  "Minimum": "সর্বনিম্ন",
+  "not available": "পাওয়া যাচ্ছে না",
+  "Loading …": "লোড হচ্ছে …"
+}

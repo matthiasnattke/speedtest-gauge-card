@@ -1,0 +1,23 @@
+{
+  "Download": "డౌన్‌లోడ్",
+  "Upload": "అప్‌లోడ్",
+  "Server": "సర్వర్",
+  "Title": "శీర్షిక",
+  "Compact view": "సంక్షిప్త వీక్షణ",
+  "Booked download speed in Mbit/s": "ఒప్పంద డౌన్‌లోడ్ వేగం (Mbit/s)",
+  "Booked upload speed in Mbit/s": "ఒప్పంద అప్‌లోడ్ వేగం (Mbit/s)",
+  "Dials end at (Mbit/s)": "స్కేల్ ముగింపు (Mbit/s)",
+  "Button that starts the measurement": "కొలతను ప్రారంభించే బటన్",
+  "Choose entities yourself": "ఎంటిటీలను మీరే ఎంచుకోండి",
+  "Speed test": "వేగ పరీక్ష",
+  "Measure now": "ఇప్పుడు కొలవండి",
+  "Measuring …": "కొలుస్తోంది …",
+  "{0} of the booked speed": "ఒప్పంద వేగంలో {0}",
+  "Failed measurements": "విఫలమైన కొలతలు",
+  "Last 7 days": "గత 7 రోజులు",
+  "Average": "సగటు",
+  "Maximum": "గరిష్ఠం",
+  "Minimum": "కనిష్ఠం",
+  "not available": "అందుబాటులో లేదు",
+  "Loading …": "లోడ్ అవుతోంది …"
+}

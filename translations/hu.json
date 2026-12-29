@@ -1,0 +1,23 @@
+{
+  "Download": "Letöltés",
+  "Upload": "Feltöltés",
+  "Server": "Kiszolgáló",
+  "Title": "Cím",
+  "Compact view": "Tömör nézet",
+  "Booked download speed in Mbit/s": "Szerződött letöltési sebesség (Mbit/s)",
+  "Booked upload speed in Mbit/s": "Szerződött feltöltési sebesség (Mbit/s)",
+  "Dials end at (Mbit/s)": "Skálák vége (Mbit/s)",
+  "Button that starts the measurement": "A mérést indító gomb",
+  "Choose entities yourself": "Entitások kézi kiválasztása",
+  "Speed test": "Sebességteszt",
+  "Measure now": "Mérés most",
+  "Measuring …": "Mérés folyamatban …",
+  "{0} of the booked speed": "A szerződött sebesség {0}-a",
+  "Failed measurements": "Sikertelen mérések",
+  "Last 7 days": "Utolsó 7 nap",
+  "Average": "Átlag",
+  "Maximum": "Maximum",
+  "Minimum": "Minimum",
+  "not available": "nem érhető el",
+  "Loading …": "Betöltés …"
+}

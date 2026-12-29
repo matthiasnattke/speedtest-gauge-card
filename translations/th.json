@@ -1,0 +1,23 @@
+{
+  "Download": "ดาวน์โหลด",
+  "Upload": "อัปโหลด",
+  "Server": "เซิร์ฟเวอร์",
+  "Title": "หัวเรื่อง",
+  "Compact view": "มุมมองกะทัดรัด",
+  "Booked download speed in Mbit/s": "ความเร็วดาวน์โหลดตามสัญญา (Mbit/s)",
+  "Booked upload speed in Mbit/s": "ความเร็วอัปโหลดตามสัญญา (Mbit/s)",
+  "Dials end at (Mbit/s)": "ค่าสุดท้ายของหน้าปัด (Mbit/s)",
+  "Button that starts the measurement": "ปุ่มที่เริ่มการวัด",
+  "Choose entities yourself": "เลือกเอนทิตีเอง",
+  "Speed test": "ทดสอบความเร็ว",
+  "Measure now": "วัดตอนนี้",
+  "Measuring …": "กำลังวัด …",
+  "{0} of the booked speed": "{0} ของความเร็วตามสัญญา",
+  "Failed measurements": "การวัดที่ล้มเหลว",
+  "Last 7 days": "7 วันล่าสุด",
+  "Average": "เฉลี่ย",
+  "Maximum": "สูงสุด",
+  "Minimum": "ต่ำสุด",
+  "not available": "ใช้งานไม่ได้",
+  "Loading …": "กำลังโหลด …"
+}

@@ -1,0 +1,23 @@
+{
+  "Download": "下載",
+  "Upload": "上傳",
+  "Server": "伺服器",
+  "Title": "標題",
+  "Compact view": "精簡檢視",
+  "Booked download speed in Mbit/s": "合約下載速度（Mbit/s）",
+  "Booked upload speed in Mbit/s": "合約上傳速度（Mbit/s）",
+  "Dials end at (Mbit/s)": "錶盤終點（Mbit/s）",
+  "Button that starts the measurement": "啟動測量的按鈕",
+  "Choose entities yourself": "自行選擇實體",
+  "Speed test": "網速測試",
+  "Measure now": "立即測量",
+  "Measuring …": "正在測量 …",
+  "{0} of the booked speed": "合約速度的 {0}",
+  "Failed measurements": "失敗的測量",
+  "Last 7 days": "過去 7 天",
+  "Average": "平均",
+  "Maximum": "最高",
+  "Minimum": "最低",
+  "not available": "無法使用",
+  "Loading …": "正在載入 …"
+}

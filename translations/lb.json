@@ -1,0 +1,23 @@
+{
+  "Download": "Download",
+  "Upload": "Upload",
+  "Server": "Server",
+  "Title": "Titel",
+  "Compact view": "Kompakt Usiicht",
+  "Booked download speed in Mbit/s": "Ofgemaachten Downloadvitess an Mbit/s",
+  "Booked upload speed in Mbit/s": "Ofgemaachten Uploadvitess an Mbit/s",
+  "Dials end at (Mbit/s)": "Enn vun de Skalen (Mbit/s)",
+  "Button that starts the measurement": "Knäppchen, deen d’Miessung start",
+  "Choose entities yourself": "Entitéite selwer wielen",
+  "Speed test": "Vitesstest",
+  "Measure now": "Elo moossen",
+  "Measuring …": "Et gëtt gemooss …",
+  "{0} of the booked speed": "{0} vun der ofgemaachter Vitess",
+  "Failed measurements": "Feelgeschloe Miessungen",
+  "Last 7 days": "Lescht 7 Deeg",
+  "Average": "Duerchschnëtt",
+  "Maximum": "Maximum",
+  "Minimum": "Minimum",
+  "not available": "net disponibel",
+  "Loading …": "Gëtt gelueden …"
+}

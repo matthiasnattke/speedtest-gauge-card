@@ -1,0 +1,23 @@
+{
+  "Download": "التنزيل",
+  "Upload": "الرفع",
+  "Server": "الخادم",
+  "Title": "العنوان",
+  "Compact view": "عرض مضغوط",
+  "Booked download speed in Mbit/s": "سرعة التنزيل المتعاقد عليها بوحدة Mbit/s",
+  "Booked upload speed in Mbit/s": "سرعة الرفع المتعاقد عليها بوحدة Mbit/s",
+  "Dials end at (Mbit/s)": "نهاية العدادات عند (Mbit/s)",
+  "Button that starts the measurement": "الزر الذي يبدأ القياس",
+  "Choose entities yourself": "اختيار الكيانات يدويًا",
+  "Speed test": "اختبار السرعة",
+  "Measure now": "قِس الآن",
+  "Measuring …": "جارٍ القياس …",
+  "{0} of the booked speed": "{0} من السرعة المتعاقد عليها",
+  "Failed measurements": "قياسات فاشلة",
+  "Last 7 days": "آخر 7 أيام",
+  "Average": "المتوسط",
+  "Maximum": "الأعلى",
+  "Minimum": "الأدنى",
+  "not available": "غير متاح",
+  "Loading …": "جارٍ التحميل …"
+}

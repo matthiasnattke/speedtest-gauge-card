@@ -1,0 +1,23 @@
+{
+  "Download": "Niðurhal",
+  "Upload": "Upphal",
+  "Server": "Þjónn",
+  "Title": "Titill",
+  "Compact view": "Þétt sýn",
+  "Booked download speed in Mbit/s": "Umsaminn niðurhalshraði í Mbit/s",
+  "Booked upload speed in Mbit/s": "Umsaminn upphalshraði í Mbit/s",
+  "Dials end at (Mbit/s)": "Endi kvarðanna (Mbit/s)",
+  "Button that starts the measurement": "Hnappur sem ræsir mælinguna",
+  "Choose entities yourself": "Velja einingar handvirkt",
+  "Speed test": "Hraðapróf",
+  "Measure now": "Mæla núna",
+  "Measuring …": "Mæling í gangi …",
+  "{0} of the booked speed": "{0} af umsömdum hraða",
+  "Failed measurements": "Misheppnaðar mælingar",
+  "Last 7 days": "Síðustu 7 dagar",
+  "Average": "Meðaltal",
+  "Maximum": "Hámark",
+  "Minimum": "Lágmark",
+  "not available": "ekki tiltækt",
+  "Loading …": "Hleð …"
+}

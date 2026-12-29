@@ -1,0 +1,23 @@
+{
+  "Download": "Nedlasting",
+  "Upload": "Opplasting",
+  "Server": "Server",
+  "Title": "Tittel",
+  "Compact view": "Kompakt visning",
+  "Booked download speed in Mbit/s": "Avtalt nedlastingshastighet i Mbit/s",
+  "Booked upload speed in Mbit/s": "Avtalt opplastingshastighet i Mbit/s",
+  "Dials end at (Mbit/s)": "Skalaene slutter ved (Mbit/s)",
+  "Button that starts the measurement": "Knapp som starter målingen",
+  "Choose entities yourself": "Velg entiteter selv",
+  "Speed test": "Hastighetstest",
+  "Measure now": "Mål nå",
+  "Measuring …": "Måler …",
+  "{0} of the booked speed": "{0} av avtalt hastighet",
+  "Failed measurements": "Mislykkede målinger",
+  "Last 7 days": "Siste 7 dager",
+  "Average": "Gjennomsnitt",
+  "Maximum": "Maksimum",
+  "Minimum": "Minimum",
+  "not available": "ikke tilgjengelig",
+  "Loading …": "Laster …"
+}

@@ -1,0 +1,23 @@
+{
+  "Download": "Ներբեռնում",
+  "Upload": "Վերբեռնում",
+  "Server": "Սերվեր",
+  "Title": "Վերնագիր",
+  "Compact view": "Սեղմ տեսք",
+  "Booked download speed in Mbit/s": "Պայմանագրային ներբեռնման արագություն (Mbit/s)",
+  "Booked upload speed in Mbit/s": "Պայմանագրային վերբեռնման արագություն (Mbit/s)",
+  "Dials end at (Mbit/s)": "Սանդղակների վերջ (Mbit/s)",
+  "Button that starts the measurement": "Չափումը սկսող կոճակ",
+  "Choose entities yourself": "Ընտրել օբյեկտները ինքնուրույն",
+  "Speed test": "Արագության ստուգում",
+  "Measure now": "Չափել հիմա",
+  "Measuring …": "Չափվում է …",
+  "{0} of the booked speed": "Պայմանագրային արագության {0}",
+  "Failed measurements": "Ձախողված չափումներ",
+  "Last 7 days": "Վերջին 7 օրը",
+  "Average": "Միջին",
+  "Maximum": "Առավելագույն",
+  "Minimum": "Նվազագույն",
+  "not available": "հասանելի չէ",
+  "Loading …": "Բեռնվում է …"
+}

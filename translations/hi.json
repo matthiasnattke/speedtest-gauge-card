@@ -1,0 +1,23 @@
+{
+  "Download": "डाउनलोड",
+  "Upload": "अपलोड",
+  "Server": "सर्वर",
+  "Title": "शीर्षक",
+  "Compact view": "संक्षिप्त दृश्य",
+  "Booked download speed in Mbit/s": "अनुबंध की डाउनलोड गति (Mbit/s)",
+  "Booked upload speed in Mbit/s": "अनुबंध की अपलोड गति (Mbit/s)",
+  "Dials end at (Mbit/s)": "मीटर का अंतिम मान (Mbit/s)",
+  "Button that starts the measurement": "माप शुरू करने वाला बटन",
+  "Choose entities yourself": "एंटिटी स्वयं चुनें",
+  "Speed test": "गति परीक्षण",
+  "Measure now": "अभी मापें",
+  "Measuring …": "माप जारी है …",
+  "{0} of the booked speed": "अनुबंध की गति का {0}",
+  "Failed measurements": "असफल माप",
+  "Last 7 days": "पिछले 7 दिन",
+  "Average": "औसत",
+  "Maximum": "अधिकतम",
+  "Minimum": "न्यूनतम",
+  "not available": "उपलब्ध नहीं",
+  "Loading …": "लोड हो रहा है …"
+}

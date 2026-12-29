@@ -1,0 +1,23 @@
+{
+  "Download": "Baixada",
+  "Upload": "Pujada",
+  "Server": "Servidor",
+  "Title": "Títol",
+  "Compact view": "Vista compacta",
+  "Booked download speed in Mbit/s": "Velocitat de baixada contractada en Mbit/s",
+  "Booked upload speed in Mbit/s": "Velocitat de pujada contractada en Mbit/s",
+  "Dials end at (Mbit/s)": "Final de les escales (Mbit/s)",
+  "Button that starts the measurement": "Botó que inicia la mesura",
+  "Choose entities yourself": "Tria les entitats manualment",
+  "Speed test": "Prova de velocitat",
+  "Measure now": "Mesura ara",
+  "Measuring …": "S’està mesurant …",
+  "{0} of the booked speed": "{0} de la velocitat contractada",
+  "Failed measurements": "Mesures fallides",
+  "Last 7 days": "Últims 7 dies",
+  "Average": "Mitjana",
+  "Maximum": "Màxim",
+  "Minimum": "Mínim",
+  "not available": "no disponible",
+  "Loading …": "S'està carregant …"
+}

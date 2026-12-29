@@ -1,0 +1,23 @@
+{
+  "Download": "הורדה",
+  "Upload": "העלאה",
+  "Server": "שרת",
+  "Title": "כותרת",
+  "Compact view": "תצוגה קומפקטית",
+  "Booked download speed in Mbit/s": "מהירות ההורדה בחוזה ב-Mbit/s",
+  "Booked upload speed in Mbit/s": "מהירות ההעלאה בחוזה ב-Mbit/s",
+  "Dials end at (Mbit/s)": "סוף הסקאלות (Mbit/s)",
+  "Button that starts the measurement": "לחצן שמתחיל את המדידה",
+  "Choose entities yourself": "בחירת ישויות ידנית",
+  "Speed test": "בדיקת מהירות",
+  "Measure now": "למדוד עכשיו",
+  "Measuring …": "מודד …",
+  "{0} of the booked speed": "{0} מהמהירות בחוזה",
+  "Failed measurements": "מדידות שנכשלו",
+  "Last 7 days": "7 הימים האחרונים",
+  "Average": "ממוצע",
+  "Maximum": "מקסימום",
+  "Minimum": "מינימום",
+  "not available": "לא זמין",
+  "Loading …": "בטעינה …"
+}

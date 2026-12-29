@@ -1,0 +1,23 @@
+{
+  "Download": "Elŝuto",
+  "Upload": "Alŝuto",
+  "Server": "Servilo",
+  "Title": "Titolo",
+  "Compact view": "Kompakta vido",
+  "Booked download speed in Mbit/s": "Kontraktita elŝuta rapido en Mbit/s",
+  "Booked upload speed in Mbit/s": "Kontraktita alŝuta rapido en Mbit/s",
+  "Dials end at (Mbit/s)": "Fino de la skaloj (Mbit/s)",
+  "Button that starts the measurement": "Butono kiu komencas la mezuradon",
+  "Choose entities yourself": "Elekti entojn mem",
+  "Speed test": "Rapidtesto",
+  "Measure now": "Mezuri nun",
+  "Measuring …": "Mezurado …",
+  "{0} of the booked speed": "{0} de la kontraktita rapido",
+  "Failed measurements": "Malsukcesaj mezuroj",
+  "Last 7 days": "Lastaj 7 tagoj",
+  "Average": "Averaĝo",
+  "Maximum": "Maksimumo",
+  "Minimum": "Minimumo",
+  "not available": "ne disponebla",
+  "Loading …": "Ŝargante …"
+}

@@ -1,0 +1,23 @@
+{
+  "Download": "Íoslódáil",
+  "Upload": "Uaslódáil",
+  "Server": "Freastalaí",
+  "Title": "Teideal",
+  "Compact view": "Amharc dlúth",
+  "Booked download speed in Mbit/s": "Luas íoslódála sa chonradh in Mbit/s",
+  "Booked upload speed in Mbit/s": "Luas uaslódála sa chonradh in Mbit/s",
+  "Dials end at (Mbit/s)": "Deireadh na ndiailí (Mbit/s)",
+  "Button that starts the measurement": "Cnaipe a thosaíonn an tomhas",
+  "Choose entities yourself": "Roghnaigh aonáin tú féin",
+  "Speed test": "Tástáil luais",
+  "Measure now": "Tomhais anois",
+  "Measuring …": "Ag tomhas …",
+  "{0} of the booked speed": "{0} den luas sa chonradh",
+  "Failed measurements": "Tomhais ar theip orthu",
+  "Last 7 days": "7 lá seo caite",
+  "Average": "Meán",
+  "Maximum": "Uasmhéid",
+  "Minimum": "Íosmhéid",
+  "not available": "níl ar fáil",
+  "Loading …": "Á lódáil …"
+}

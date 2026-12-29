@@ -1,0 +1,23 @@
+{
+  "Download": "Deskarga",
+  "Upload": "Igoera",
+  "Server": "Zerbitzaria",
+  "Title": "Izenburua",
+  "Compact view": "Ikuspegi trinkoa",
+  "Booked download speed in Mbit/s": "Kontratatutako deskarga-abiadura (Mbit/s)",
+  "Booked upload speed in Mbit/s": "Kontratatutako igoera-abiadura (Mbit/s)",
+  "Dials end at (Mbit/s)": "Eskalen amaiera (Mbit/s)",
+  "Button that starts the measurement": "Neurketa abiarazten duen botoia",
+  "Choose entities yourself": "Aukeratu entitateak eskuz",
+  "Speed test": "Abiadura-proba",
+  "Measure now": "Neurtu orain",
+  "Measuring …": "Neurtzen …",
+  "{0} of the booked speed": "Kontratatutako abiaduraren {0}",
+  "Failed measurements": "Huts egindako neurketak",
+  "Last 7 days": "Azken 7 egunak",
+  "Average": "Batezbestekoa",
+  "Maximum": "Gehienezkoa",
+  "Minimum": "Gutxienekoa",
+  "not available": "ez dago erabilgarri",
+  "Loading …": "Kargatzen …"
+}

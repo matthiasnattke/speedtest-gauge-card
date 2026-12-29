@@ -1,0 +1,23 @@
+{
+  "Download": "İndirme",
+  "Upload": "Yükleme",
+  "Server": "Sunucu",
+  "Title": "Başlık",
+  "Compact view": "Sıkışık görünüm",
+  "Booked download speed in Mbit/s": "Sözleşmedeki indirme hızı (Mbit/s)",
+  "Booked upload speed in Mbit/s": "Sözleşmedeki yükleme hızı (Mbit/s)",
+  "Dials end at (Mbit/s)": "Göstergelerin sonu (Mbit/s)",
+  "Button that starts the measurement": "Ölçümü başlatan düğme",
+  "Choose entities yourself": "Varlıkları kendiniz seçin",
+  "Speed test": "Hız testi",
+  "Measure now": "Şimdi ölç",
+  "Measuring …": "Ölçülüyor …",
+  "{0} of the booked speed": "Sözleşme hızının {0} kadarı",
+  "Failed measurements": "Başarısız ölçümler",
+  "Last 7 days": "Son 7 gün",
+  "Average": "Ortalama",
+  "Maximum": "En yüksek",
+  "Minimum": "En düşük",
+  "not available": "kullanılamıyor",
+  "Loading …": "Yükleniyor …"
+}

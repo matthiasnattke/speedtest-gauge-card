@@ -1,0 +1,23 @@
+{
+  "Download": "ჩამოტვირთვა",
+  "Upload": "ატვირთვა",
+  "Server": "სერვერი",
+  "Title": "სათაური",
+  "Compact view": "კომპაქტური ხედი",
+  "Booked download speed in Mbit/s": "ხელშეკრულების ჩამოტვირთვის სიჩქარე (Mbit/s)",
+  "Booked upload speed in Mbit/s": "ხელშეკრულების ატვირთვის სიჩქარე (Mbit/s)",
+  "Dials end at (Mbit/s)": "სკალების ბოლო (Mbit/s)",
+  "Button that starts the measurement": "ღილაკი, რომელიც იწყებს გაზომვას",
+  "Choose entities yourself": "ობიექტების ხელით არჩევა",
+  "Speed test": "სიჩქარის ტესტი",
+  "Measure now": "გაზომვა ახლავე",
+  "Measuring …": "მიმდინარეობს გაზომვა …",
+  "{0} of the booked speed": "ხელშეკრულების სიჩქარის {0}",
+  "Failed measurements": "წარუმატებელი გაზომვები",
+  "Last 7 days": "ბოლო 7 დღე",
+  "Average": "საშუალო",
+  "Maximum": "მაქსიმუმი",
+  "Minimum": "მინიმუმი",
+  "not available": "მიუწვდომელია",
+  "Loading …": "იტვირთება …"
+}

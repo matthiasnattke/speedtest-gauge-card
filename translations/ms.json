@@ -1,0 +1,23 @@
+{
+  "Download": "Muat turun",
+  "Upload": "Muat naik",
+  "Server": "Pelayan",
+  "Title": "Tajuk",
+  "Compact view": "Paparan padat",
+  "Booked download speed in Mbit/s": "Kelajuan muat turun dalam kontrak (Mbit/s)",
+  "Booked upload speed in Mbit/s": "Kelajuan muat naik dalam kontrak (Mbit/s)",
+  "Dials end at (Mbit/s)": "Penghujung skala (Mbit/s)",
+  "Button that starts the measurement": "Butang yang memulakan ukuran",
+  "Choose entities yourself": "Pilih entiti sendiri",
+  "Speed test": "Ujian kelajuan",
+  "Measure now": "Ukur sekarang",
+  "Measuring …": "Sedang mengukur …",
+  "{0} of the booked speed": "{0} daripada kelajuan kontrak",
+  "Failed measurements": "Ukuran gagal",
+  "Last 7 days": "7 hari lepas",
+  "Average": "Purata",
+  "Maximum": "Maksimum",
+  "Minimum": "Minimum",
+  "not available": "tidak tersedia",
+  "Loading …": "Memuatkan …"
+}

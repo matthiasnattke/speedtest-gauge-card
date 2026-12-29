@@ -1,0 +1,23 @@
+{
+  "Download": "Lejupielāde",
+  "Upload": "Augšupielāde",
+  "Server": "Serveris",
+  "Title": "Virsraksts",
+  "Compact view": "Kompakts skats",
+  "Booked download speed in Mbit/s": "Līgumā noteiktais lejupielādes ātrums (Mbit/s)",
+  "Booked upload speed in Mbit/s": "Līgumā noteiktais augšupielādes ātrums (Mbit/s)",
+  "Dials end at (Mbit/s)": "Skalu beigas (Mbit/s)",
+  "Button that starts the measurement": "Poga, kas sāk mērījumu",
+  "Choose entities yourself": "Izvēlēties entītijas pašam",
+  "Speed test": "Ātruma tests",
+  "Measure now": "Mērīt tagad",
+  "Measuring …": "Notiek mērīšana …",
+  "{0} of the booked speed": "{0} no līguma ātruma",
+  "Failed measurements": "Neizdevušies mērījumi",
+  "Last 7 days": "Pēdējās 7 dienas",
+  "Average": "Vidēji",
+  "Maximum": "Maksimums",
+  "Minimum": "Minimums",
+  "not available": "nav pieejams",
+  "Loading …": "Ielāde …"
+}

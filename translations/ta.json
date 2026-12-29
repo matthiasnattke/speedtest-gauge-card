@@ -1,0 +1,23 @@
+{
+  "Download": "பதிவிறக்கம்",
+  "Upload": "பதிவேற்றம்",
+  "Server": "சேவையகம்",
+  "Title": "தலைப்பு",
+  "Compact view": "சுருக்கமான காட்சி",
+  "Booked download speed in Mbit/s": "ஒப்பந்தப் பதிவிறக்க வேகம் (Mbit/s)",
+  "Booked upload speed in Mbit/s": "ஒப்பந்தப் பதிவேற்ற வேகம் (Mbit/s)",
+  "Dials end at (Mbit/s)": "அளவுகோலின் முடிவு (Mbit/s)",
+  "Button that starts the measurement": "அளவீட்டைத் தொடங்கும் பொத்தான்",
+  "Choose entities yourself": "உருப்படிகளை நீங்களே தேர்ந்தெடுக்கவும்",
+  "Speed test": "வேக சோதனை",
+  "Measure now": "இப்போது அளவிடு",
+  "Measuring …": "அளவிடுகிறது …",
+  "{0} of the booked speed": "ஒப்பந்த வேகத்தில் {0}",
+  "Failed measurements": "தோல்வியடைந்த அளவீடுகள்",
+  "Last 7 days": "கடந்த 7 நாட்கள்",
+  "Average": "சராசரி",
+  "Maximum": "அதிகபட்சம்",
+  "Minimum": "குறைந்தபட்சம்",
+  "not available": "கிடைக்கவில்லை",
+  "Loading …": "ஏற்றுகிறது …"
+}

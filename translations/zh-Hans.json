@@ -1,0 +1,23 @@
+{
+  "Download": "下载",
+  "Upload": "上传",
+  "Server": "服务器",
+  "Title": "标题",
+  "Compact view": "紧凑视图",
+  "Booked download speed in Mbit/s": "合同下载速度（Mbit/s）",
+  "Booked upload speed in Mbit/s": "合同上传速度（Mbit/s）",
+  "Dials end at (Mbit/s)": "表盘终点（Mbit/s）",
+  "Button that starts the measurement": "启动测量的按钮",
+  "Choose entities yourself": "自行选择实体",
+  "Speed test": "网速测试",
+  "Measure now": "立即测量",
+  "Measuring …": "正在测量 …",
+  "{0} of the booked speed": "合同速度的 {0}",
+  "Failed measurements": "失败的测量",
+  "Last 7 days": "过去 7 天",
+  "Average": "平均",
+  "Maximum": "最高",
+  "Minimum": "最低",
+  "not available": "不可用",
+  "Loading …": "正在加载 …"
+}

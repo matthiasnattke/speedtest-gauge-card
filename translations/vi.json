@@ -1,0 +1,23 @@
+{
+  "Download": "Tải xuống",
+  "Upload": "Tải lên",
+  "Server": "Máy chủ",
+  "Title": "Tiêu đề",
+  "Compact view": "Hiển thị gọn",
+  "Booked download speed in Mbit/s": "Tốc độ tải xuống theo hợp đồng (Mbit/s)",
+  "Booked upload speed in Mbit/s": "Tốc độ tải lên theo hợp đồng (Mbit/s)",
+  "Dials end at (Mbit/s)": "Giá trị cuối của thang đo (Mbit/s)",
+  "Button that starts the measurement": "Nút bắt đầu đo",
+  "Choose entities yourself": "Tự chọn thực thể",
+  "Speed test": "Kiểm tra tốc độ",
+  "Measure now": "Đo ngay",
+  "Measuring …": "Đang đo …",
+  "{0} of the booked speed": "{0} tốc độ theo hợp đồng",
+  "Failed measurements": "Lần đo thất bại",
+  "Last 7 days": "7 ngày qua",
+  "Average": "Trung bình",
+  "Maximum": "Cao nhất",
+  "Minimum": "Thấp nhất",
+  "not available": "không khả dụng",
+  "Loading …": "Đang tải …"
+}

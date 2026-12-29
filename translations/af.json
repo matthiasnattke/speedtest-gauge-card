@@ -1,0 +1,23 @@
+{
+  "Download": "Aflaai",
+  "Upload": "Oplaai",
+  "Server": "Bediener",
+  "Title": "Titel",
+  "Compact view": "Kompakte aansig",
+  "Booked download speed in Mbit/s": "Ooreengekome aflaaispoed in Mbit/s",
+  "Booked upload speed in Mbit/s": "Ooreengekome oplaaispoed in Mbit/s",
+  "Dials end at (Mbit/s)": "Meters eindig by (Mbit/s)",
+  "Button that starts the measurement": "Knoppie wat die meting begin",
+  "Choose entities yourself": "Kies entiteite self",
+  "Speed test": "Spoedtoets",
+  "Measure now": "Meet nou",
+  "Measuring …": "Meet tans …",
+  "{0} of the booked speed": "{0} van die ooreengekome spoed",
+  "Failed measurements": "Mislukte metings",
+  "Last 7 days": "Laaste 7 dae",
+  "Average": "Gemiddeld",
+  "Maximum": "Maksimum",
+  "Minimum": "Minimum",
+  "not available": "nie beskikbaar nie",
+  "Loading …": "Laai tans …"
+}

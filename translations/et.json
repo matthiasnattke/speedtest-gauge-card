@@ -1,0 +1,23 @@
+{
+  "Download": "Allalaadimine",
+  "Upload": "Üleslaadimine",
+  "Server": "Server",
+  "Title": "Pealkiri",
+  "Compact view": "Kompaktne vaade",
+  "Booked download speed in Mbit/s": "Lepinguline allalaadimiskiirus (Mbit/s)",
+  "Booked upload speed in Mbit/s": "Lepinguline üleslaadimiskiirus (Mbit/s)",
+  "Dials end at (Mbit/s)": "Skaalade lõpp (Mbit/s)",
+  "Button that starts the measurement": "Nupp, mis käivitab mõõtmise",
+  "Choose entities yourself": "Vali olemid ise",
+  "Speed test": "Kiirustest",
+  "Measure now": "Mõõda kohe",
+  "Measuring …": "Mõõtmine …",
+  "{0} of the booked speed": "{0} lepingulisest kiirusest",
+  "Failed measurements": "Ebaõnnestunud mõõtmised",
+  "Last 7 days": "Viimased 7 päeva",
+  "Average": "Keskmine",
+  "Maximum": "Suurim",
+  "Minimum": "Vähim",
+  "not available": "pole saadaval",
+  "Loading …": "Laadimine …"
+}

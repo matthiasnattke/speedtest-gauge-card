@@ -1,0 +1,23 @@
+{
+  "Download": "ഡൗൺലോഡ്",
+  "Upload": "അപ്‌ലോഡ്",
+  "Server": "സെർവർ",
+  "Title": "തലക്കെട്ട്",
+  "Compact view": "ചുരുക്കിയ കാഴ്ച",
+  "Booked download speed in Mbit/s": "കരാറിലെ ഡൗൺലോഡ് വേഗം (Mbit/s)",
+  "Booked upload speed in Mbit/s": "കരാറിലെ അപ്‌ലോഡ് വേഗം (Mbit/s)",
+  "Dials end at (Mbit/s)": "സ്കെയിലിന്റെ അവസാനം (Mbit/s)",
+  "Button that starts the measurement": "അളവ് തുടങ്ങുന്ന ബട്ടൺ",
+  "Choose entities yourself": "എന്റിറ്റികൾ സ്വയം തിരഞ്ഞെടുക്കുക",
+  "Speed test": "വേഗ പരിശോധന",
+  "Measure now": "ഇപ്പോൾ അളക്കുക",
+  "Measuring …": "അളക്കുന്നു …",
+  "{0} of the booked speed": "കരാർ വേഗത്തിന്റെ {0}",
+  "Failed measurements": "പരാജയപ്പെട്ട അളവുകൾ",
+  "Last 7 days": "കഴിഞ്ഞ 7 ദിവസം",
+  "Average": "ശരാശരി",
+  "Maximum": "പരമാവധി",
+  "Minimum": "കുറഞ്ഞത്",
+  "not available": "ലഭ്യമല്ല",
+  "Loading …": "ലോഡ് ചെയ്യുന്നു …"
+}

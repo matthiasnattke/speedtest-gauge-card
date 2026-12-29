@@ -1,0 +1,23 @@
+{
+  "Download": "Descarga",
+  "Upload": "Subida",
+  "Server": "Servidor",
+  "Title": "Título",
+  "Compact view": "Vista compacta",
+  "Booked download speed in Mbit/s": "Velocidad de descarga contratada en Mbit/s",
+  "Booked upload speed in Mbit/s": "Velocidad de subida contratada en Mbit/s",
+  "Dials end at (Mbit/s)": "Final de las escalas (Mbit/s)",
+  "Button that starts the measurement": "Botón que inicia la medición",
+  "Choose entities yourself": "Elegir las entidades manualmente",
+  "Speed test": "Prueba de velocidad",
+  "Measure now": "Medir ahora",
+  "Measuring …": "Midiendo …",
+  "{0} of the booked speed": "{0} de la velocidad contratada",
+  "Failed measurements": "Mediciones fallidas",
+  "Last 7 days": "Últimos 7 días",
+  "Average": "Media",
+  "Maximum": "Máximo",
+  "Minimum": "Mínimo",
+  "not available": "no disponible",
+  "Loading …": "Cargando …"
+}

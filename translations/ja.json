@@ -1,0 +1,23 @@
+{
+  "Download": "ダウンロード",
+  "Upload": "アップロード",
+  "Server": "サーバー",
+  "Title": "タイトル",
+  "Compact view": "コンパクト表示",
+  "Booked download speed in Mbit/s": "契約上のダウンロード速度（Mbit/s）",
+  "Booked upload speed in Mbit/s": "契約上のアップロード速度（Mbit/s）",
+  "Dials end at (Mbit/s)": "目盛りの上限（Mbit/s）",
+  "Button that starts the measurement": "測定を開始するボタン",
+  "Choose entities yourself": "エンティティを自分で選ぶ",
+  "Speed test": "速度テスト",
+  "Measure now": "今すぐ測定",
+  "Measuring …": "測定中 …",
+  "{0} of the booked speed": "契約速度の{0}",
+  "Failed measurements": "失敗した測定",
+  "Last 7 days": "過去 7 日間",
+  "Average": "平均",
+  "Maximum": "最大",
+  "Minimum": "最小",
+  "not available": "利用できません",
+  "Loading …": "読み込み中 …"
+}

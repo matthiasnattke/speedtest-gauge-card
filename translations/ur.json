@@ -1,0 +1,23 @@
+{
+  "Download": "ڈاؤن لوڈ",
+  "Upload": "اپ لوڈ",
+  "Server": "سرور",
+  "Title": "عنوان",
+  "Compact view": "مختصر منظر",
+  "Booked download speed in Mbit/s": "معاہدے کی ڈاؤن لوڈ رفتار (Mbit/s)",
+  "Booked upload speed in Mbit/s": "معاہدے کی اپ لوڈ رفتار (Mbit/s)",
+  "Dials end at (Mbit/s)": "پیمانے کا اختتام (Mbit/s)",
+  "Button that starts the measurement": "پیمائش شروع کرنے والا بٹن",
+  "Choose entities yourself": "اینٹٹیاں خود چنیں",
+  "Speed test": "رفتار کی جانچ",
+  "Measure now": "ابھی ناپیں",
+  "Measuring …": "پیمائش جاری ہے …",
+  "{0} of the booked speed": "معاہدے کی رفتار کا {0}",
+  "Failed measurements": "ناکام پیمائشیں",
+  "Last 7 days": "پچھلے 7 دن",
+  "Average": "اوسط",
+  "Maximum": "زیادہ سے زیادہ",
+  "Minimum": "کم سے کم",
+  "not available": "دستیاب نہیں",
+  "Loading …": "لوڈ ہو رہا ہے …"
+}

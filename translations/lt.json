@@ -1,0 +1,23 @@
+{
+  "Download": "Atsisiuntimas",
+  "Upload": "Įkėlimas",
+  "Server": "Serveris",
+  "Title": "Pavadinimo eilutė",
+  "Compact view": "Glaustas vaizdas",
+  "Booked download speed in Mbit/s": "Sutartas atsisiuntimo greitis (Mbit/s)",
+  "Booked upload speed in Mbit/s": "Sutartas įkėlimo greitis (Mbit/s)",
+  "Dials end at (Mbit/s)": "Skalių pabaiga (Mbit/s)",
+  "Button that starts the measurement": "Mygtukas, pradedantis matavimą",
+  "Choose entities yourself": "Pasirinkti objektus patiems",
+  "Speed test": "Greičio testas",
+  "Measure now": "Matuoti dabar",
+  "Measuring …": "Matuojama …",
+  "{0} of the booked speed": "{0} sutarto greičio",
+  "Failed measurements": "Nepavykę matavimai",
+  "Last 7 days": "Paskutinės 7 dienos",
+  "Average": "Vidurkis",
+  "Maximum": "Didžiausia",
+  "Minimum": "Mažiausia",
+  "not available": "nepasiekiamas",
+  "Loading …": "Įkeliama …"
+}

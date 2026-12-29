@@ -1,0 +1,6 @@
+{
+  "name": "Speedtest Gauge Card",
+  "filename": "speedtest-gauge-card.js",
+  "render_readme": true,
+  "homeassistant": "2025.1.0"
+}

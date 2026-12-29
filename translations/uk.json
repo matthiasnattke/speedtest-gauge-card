@@ -1,0 +1,23 @@
+{
+  "Download": "Завантаження",
+  "Upload": "Вивантаження",
+  "Server": "Сервер",
+  "Title": "Заголовок",
+  "Compact view": "Компактний вигляд",
+  "Booked download speed in Mbit/s": "Швидкість завантаження за договором, Mbit/s",
+  "Booked upload speed in Mbit/s": "Швидкість вивантаження за договором, Mbit/s",
+  "Dials end at (Mbit/s)": "Кінець шкали (Mbit/s)",
+  "Button that starts the measurement": "Кнопка, що запускає вимірювання",
+  "Choose entities yourself": "Вибрати сутності вручну",
+  "Speed test": "Тест швидкості",
+  "Measure now": "Виміряти зараз",
+  "Measuring …": "Триває вимірювання …",
+  "{0} of the booked speed": "{0} від швидкості за договором",
+  "Failed measurements": "Невдалі вимірювання",
+  "Last 7 days": "Останні 7 днів",
+  "Average": "Середнє",
+  "Maximum": "Максимум",
+  "Minimum": "Мінімум",
+  "not available": "недоступний",
+  "Loading …": "Завантаження …"
+}

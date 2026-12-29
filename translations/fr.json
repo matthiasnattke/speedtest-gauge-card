@@ -1,0 +1,23 @@
+{
+  "Download": "Téléchargement",
+  "Upload": "Envoi",
+  "Server": "Serveur",
+  "Title": "Titre",
+  "Compact view": "Vue compacte",
+  "Booked download speed in Mbit/s": "Débit de téléchargement souscrit en Mbit/s",
+  "Booked upload speed in Mbit/s": "Débit d’envoi souscrit en Mbit/s",
+  "Dials end at (Mbit/s)": "Fin des cadrans (Mbit/s)",
+  "Button that starts the measurement": "Bouton qui lance la mesure",
+  "Choose entities yourself": "Choisir soi-même les entités",
+  "Speed test": "Test de débit",
+  "Measure now": "Mesurer maintenant",
+  "Measuring …": "Mesure en cours …",
+  "{0} of the booked speed": "{0} du débit souscrit",
+  "Failed measurements": "Mesures échouées",
+  "Last 7 days": "7 derniers jours",
+  "Average": "Moyenne",
+  "Maximum": "Maximum",
+  "Minimum": "Minimum",
+  "not available": "indisponible",
+  "Loading …": "Chargement …"
+}

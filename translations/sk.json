@@ -1,0 +1,23 @@
+{
+  "Download": "Sťahovanie",
+  "Upload": "Odosielanie",
+  "Server": "Server",
+  "Title": "Nadpis",
+  "Compact view": "Kompaktné zobrazenie",
+  "Booked download speed in Mbit/s": "Dohodnutá rýchlosť sťahovania v Mbit/s",
+  "Booked upload speed in Mbit/s": "Dohodnutá rýchlosť odosielania v Mbit/s",
+  "Dials end at (Mbit/s)": "Koniec stupníc (Mbit/s)",
+  "Button that starts the measurement": "Tlačidlo, ktoré spustí meranie",
+  "Choose entities yourself": "Vybrať entity ručne",
+  "Speed test": "Test rýchlosti",
+  "Measure now": "Zmerať teraz",
+  "Measuring …": "Meria sa …",
+  "{0} of the booked speed": "{0} dohodnutej rýchlosti",
+  "Failed measurements": "Neúspešné merania",
+  "Last 7 days": "Posledných 7 dní",
+  "Average": "Priemer",
+  "Maximum": "Maximum",
+  "Minimum": "Minimum",
+  "not available": "nedostupný",
+  "Loading …": "Načítava sa …"
+}

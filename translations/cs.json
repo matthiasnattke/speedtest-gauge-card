@@ -1,0 +1,23 @@
+{
+  "Download": "Stahování",
+  "Upload": "Odesílání",
+  "Server": "Server",
+  "Title": "Název karty",
+  "Compact view": "Kompaktní zobrazení",
+  "Booked download speed in Mbit/s": "Sjednaná rychlost stahování v Mbit/s",
+  "Booked upload speed in Mbit/s": "Sjednaná rychlost odesílání v Mbit/s",
+  "Dials end at (Mbit/s)": "Konec stupnic (Mbit/s)",
+  "Button that starts the measurement": "Tlačítko, které spustí měření",
+  "Choose entities yourself": "Vybrat entity ručně",
+  "Speed test": "Test rychlosti",
+  "Measure now": "Změřit nyní",
+  "Measuring …": "Měří se …",
+  "{0} of the booked speed": "{0} sjednané rychlosti",
+  "Failed measurements": "Neúspěšná měření",
+  "Last 7 days": "Posledních 7 dní",
+  "Average": "Průměr",
+  "Maximum": "Maximum",
+  "Minimum": "Minimum",
+  "not available": "nedostupný",
+  "Loading …": "Načítání …"
+}

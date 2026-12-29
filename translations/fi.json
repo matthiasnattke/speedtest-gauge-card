@@ -1,0 +1,23 @@
+{
+  "Download": "Lataus",
+  "Upload": "Lähetys",
+  "Server": "Palvelin",
+  "Title": "Otsikko",
+  "Compact view": "Tiivis näkymä",
+  "Booked download speed in Mbit/s": "Sovittu latausnopeus (Mbit/s)",
+  "Booked upload speed in Mbit/s": "Sovittu lähetysnopeus (Mbit/s)",
+  "Dials end at (Mbit/s)": "Asteikkojen loppu (Mbit/s)",
+  "Button that starts the measurement": "Painike, joka aloittaa mittauksen",
+  "Choose entities yourself": "Valitse entiteetit itse",
+  "Speed test": "Nopeustesti",
+  "Measure now": "Mittaa nyt",
+  "Measuring …": "Mitataan …",
+  "{0} of the booked speed": "{0} sovitusta nopeudesta",
+  "Failed measurements": "Epäonnistuneet mittaukset",
+  "Last 7 days": "Viimeiset 7 päivää",
+  "Average": "Keskiarvo",
+  "Maximum": "Suurin",
+  "Minimum": "Pienin",
+  "not available": "ei käytettävissä",
+  "Loading …": "Ladataan …"
+}

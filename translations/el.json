@@ -1,0 +1,23 @@
+{
+  "Download": "Λήψη",
+  "Upload": "Αποστολή",
+  "Server": "Διακομιστής",
+  "Title": "Τίτλος",
+  "Compact view": "Συμπαγής προβολή",
+  "Booked download speed in Mbit/s": "Συμφωνημένη ταχύτητα λήψης σε Mbit/s",
+  "Booked upload speed in Mbit/s": "Συμφωνημένη ταχύτητα αποστολής σε Mbit/s",
+  "Dials end at (Mbit/s)": "Τέλος κλίμακας (Mbit/s)",
+  "Button that starts the measurement": "Κουμπί που ξεκινά τη μέτρηση",
+  "Choose entities yourself": "Επιλογή οντοτήτων χειροκίνητα",
+  "Speed test": "Δοκιμή ταχύτητας",
+  "Measure now": "Μέτρηση τώρα",
+  "Measuring …": "Γίνεται μέτρηση …",
+  "{0} of the booked speed": "{0} της συμφωνημένης ταχύτητας",
+  "Failed measurements": "Αποτυχημένες μετρήσεις",
+  "Last 7 days": "Τελευταίες 7 ημέρες",
+  "Average": "Μέσος όρος",
+  "Maximum": "Μέγιστο",
+  "Minimum": "Ελάχιστο",
+  "not available": "μη διαθέσιμο",
+  "Loading …": "Φόρτωση …"
+}

@@ -1,0 +1,23 @@
+{
+  "Download": "Загрузка",
+  "Upload": "Отдача",
+  "Server": "Сервер",
+  "Title": "Заголовок",
+  "Compact view": "Компактный вид",
+  "Booked download speed in Mbit/s": "Скорость загрузки по договору, Mbit/s",
+  "Booked upload speed in Mbit/s": "Скорость отдачи по договору, Mbit/s",
+  "Dials end at (Mbit/s)": "Конец шкалы (Mbit/s)",
+  "Button that starts the measurement": "Кнопка запуска измерения",
+  "Choose entities yourself": "Выбрать объекты вручную",
+  "Speed test": "Тест скорости",
+  "Measure now": "Измерить сейчас",
+  "Measuring …": "Идёт измерение …",
+  "{0} of the booked speed": "{0} от скорости по договору",
+  "Failed measurements": "Неудачные измерения",
+  "Last 7 days": "Последние 7 дней",
+  "Average": "Среднее",
+  "Maximum": "Максимум",
+  "Minimum": "Минимум",
+  "not available": "недоступен",
+  "Loading …": "Загрузка …"
+}

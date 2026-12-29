@@ -1,0 +1,23 @@
+{
+  "Download": "Download",
+  "Upload": "Upload",
+  "Server": "Server",
+  "Title": "Titel",
+  "Compact view": "Compacte weergave",
+  "Booked download speed in Mbit/s": "Afgesproken downloadsnelheid in Mbit/s",
+  "Booked upload speed in Mbit/s": "Afgesproken uploadsnelheid in Mbit/s",
+  "Dials end at (Mbit/s)": "Einde van de schalen (Mbit/s)",
+  "Button that starts the measurement": "Knop die de meting start",
+  "Choose entities yourself": "Zelf entiteiten kiezen",
+  "Speed test": "Snelheidstest",
+  "Measure now": "Nu meten",
+  "Measuring …": "Bezig met meten …",
+  "{0} of the booked speed": "{0} van de afgesproken snelheid",
+  "Failed measurements": "Mislukte metingen",
+  "Last 7 days": "Afgelopen 7 dagen",
+  "Average": "Gemiddelde",
+  "Maximum": "Maximum",
+  "Minimum": "Minimum",
+  "not available": "niet beschikbaar",
+  "Loading …": "Laden …"
+}

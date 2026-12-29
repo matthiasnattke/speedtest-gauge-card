@@ -1,0 +1,23 @@
+{
+  "Download": "دانلود",
+  "Upload": "آپلود",
+  "Server": "سرور",
+  "Title": "عنوان",
+  "Compact view": "نمای فشرده",
+  "Booked download speed in Mbit/s": "سرعت دانلود قرارداد به Mbit/s",
+  "Booked upload speed in Mbit/s": "سرعت آپلود قرارداد به Mbit/s",
+  "Dials end at (Mbit/s)": "پایان عقربه‌ها (Mbit/s)",
+  "Button that starts the measurement": "دکمه‌ای که اندازه‌گیری را آغاز می‌کند",
+  "Choose entities yourself": "انتخاب دستی موجودیت‌ها",
+  "Speed test": "آزمایش سرعت",
+  "Measure now": "اکنون اندازه‌گیری کن",
+  "Measuring …": "در حال اندازه‌گیری …",
+  "{0} of the booked speed": "{0} از سرعت قرارداد",
+  "Failed measurements": "اندازه‌گیری‌های ناموفق",
+  "Last 7 days": "۷ روز گذشته",
+  "Average": "میانگین",
+  "Maximum": "بیشینه",
+  "Minimum": "کمینه",
+  "not available": "در دسترس نیست",
+  "Loading …": "در حال بارگذاری …"
+}

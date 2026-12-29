@@ -1,0 +1,23 @@
+{
+  "Download": "Преузимање",
+  "Upload": "Слање",
+  "Server": "Сервер",
+  "Title": "Наслов",
+  "Compact view": "Сажет приказ",
+  "Booked download speed in Mbit/s": "Уговорена брзина преузимања у Mbit/s",
+  "Booked upload speed in Mbit/s": "Уговорена брзина слања у Mbit/s",
+  "Dials end at (Mbit/s)": "Крај скала (Mbit/s)",
+  "Button that starts the measurement": "Дугме које покреће мерење",
+  "Choose entities yourself": "Сами изаберите ентитете",
+  "Speed test": "Тест брзине",
+  "Measure now": "Измери сада",
+  "Measuring …": "Мерење …",
+  "{0} of the booked speed": "{0} уговорене брзине",
+  "Failed measurements": "Неуспела мерења",
+  "Last 7 days": "Последњих 7 дана",
+  "Average": "Просек",
+  "Maximum": "Највише",
+  "Minimum": "Најниже",
+  "not available": "није доступно",
+  "Loading …": "Учитавање …"
+}

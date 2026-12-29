@@ -1,0 +1,23 @@
+{
+  "Download": "Lawrlwytho",
+  "Upload": "Uwchlwytho",
+  "Server": "Gweinydd",
+  "Title": "Teitl",
+  "Compact view": "Golwg gryno",
+  "Booked download speed in Mbit/s": "Cyflymder lawrlwytho yn y contract mewn Mbit/s",
+  "Booked upload speed in Mbit/s": "Cyflymder uwchlwytho yn y contract mewn Mbit/s",
+  "Dials end at (Mbit/s)": "Diwedd y deialau (Mbit/s)",
+  "Button that starts the measurement": "Botwm sy’n dechrau’r mesuriad",
+  "Choose entities yourself": "Dewis endidau eich hun",
+  "Speed test": "Prawf cyflymder",
+  "Measure now": "Mesur nawr",
+  "Measuring …": "Yn mesur …",
+  "{0} of the booked speed": "{0} o’r cyflymder yn y contract",
+  "Failed measurements": "Mesuriadau a fethodd",
+  "Last 7 days": "7 diwrnod diwethaf",
+  "Average": "Cyfartaledd",
+  "Maximum": "Uchafswm",
+  "Minimum": "Isafswm",
+  "not available": "ddim ar gael",
+  "Loading …": "Yn llwytho …"
+}

@@ -1,0 +1,23 @@
+{
+  "Download": "Shkarkimi",
+  "Upload": "Ngarkimi",
+  "Server": "Serveri",
+  "Title": "Titulli",
+  "Compact view": "Pamje kompakte",
+  "Booked download speed in Mbit/s": "Shpejtësia e shkarkimit sipas kontratës në Mbit/s",
+  "Booked upload speed in Mbit/s": "Shpejtësia e ngarkimit sipas kontratës në Mbit/s",
+  "Dials end at (Mbit/s)": "Fundi i shkallëve (Mbit/s)",
+  "Button that starts the measurement": "Butoni që nis matjen",
+  "Choose entities yourself": "Zgjidhni vetë entitetet",
+  "Speed test": "Test shpejtësie",
+  "Measure now": "Mat tani",
+  "Measuring …": "Po matet …",
+  "{0} of the booked speed": "{0} e shpejtësisë së kontratës",
+  "Failed measurements": "Matje të dështuara",
+  "Last 7 days": "7 ditët e fundit",
+  "Average": "Mesatarja",
+  "Maximum": "Maksimumi",
+  "Minimum": "Minimumi",
+  "not available": "i padisponueshëm",
+  "Loading …": "Po ngarkohet …"
+}
