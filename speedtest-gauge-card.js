@@ -1,6 +1,6 @@
 /* Speedtest Gauge Card – the last speed test as two dials, with the booked speed, a week of history and a button to measure.
    All Home Assistant languages, follows the user's language.  MIT License – see LICENSE */
-const SGC_VERSION = '1.0.0';
+const SGC_VERSION = '1.1.0';
 // English and German are built in. All other languages of Home Assistant are in speedtest-gauge-card-lang.js (made from translations/*.json) and are loaded when needed.
 const SGC_ALIAS = { 'es-419': 'es', gsw: 'de', nn: 'nb', no: 'nb' };
 const SGC_CODES = ['af', 'ar', 'bg', 'bn', 'bs', 'ca', 'cs', 'cy', 'da', 'el', 'eo', 'es', 'et', 'eu', 'fa', 'fi', 'fr', 'fy', 'ga', 'gl', 'he', 'hi', 'hr', 'hu', 'hy', 'id', 'is', 'it', 'ja', 'ka', 'ko', 'lb', 'lt', 'lv', 'mk', 'ml', 'ms', 'nb', 'nl', 'pl', 'pt', 'pt-BR', 'ro', 'ru', 'sk', 'sl', 'sq', 'sr', 'sr-Latn', 'sv', 'ta', 'te', 'th', 'tr', 'uk', 'ur', 'vi', 'zh-Hans', 'zh-Hant'];
@@ -195,6 +195,6 @@ button{font:inherit;font-size:13px;margin-top:12px;border:0;border-radius:99px;p
 }
 if (!customElements.get('speedtest-gauge-card')) customElements.define('speedtest-gauge-card', SpeedtestGaugeCard);
 window.customCards = window.customCards || [];
-if (!window.customCards.some((c) => c.type === 'speedtest-gauge-card')) window.customCards.push({ type: 'speedtest-gauge-card', name: 'Speedtest Gauge Card', description: 'The last speed test as two dials with a week of history', documentationURL: 'https://github.com/matthiasnattke/speedtest-gauge-card', getEntitySuggestion: (h, id) => (sgcIs(h, id) ? { config: { type: 'custom:speedtest-gauge-card', download: id } } : null) });
+if (!window.customCards.some((c) => c.type === 'speedtest-gauge-card')) window.customCards.push({ type: 'speedtest-gauge-card', name: 'Speedtest Gauge Card', description: 'The last speed test as two dials with a week of history', preview: true, documentationURL: 'https://github.com/matthiasnattke/speedtest-gauge-card', getEntitySuggestion: (h, id) => (sgcIs(h, id) ? { config: { type: 'custom:speedtest-gauge-card', download: id } } : null) });
 console.info(`%c SPEEDTEST-GAUGE-CARD %c ${SGC_VERSION} `, 'color:#fff;background:#2f9e5b;font-weight:700', 'color:#2f9e5b;background:#fff');
 { const el = document.querySelector('home-assistant'); if (el && el.hass) SGC_LANG(el.hass); }
